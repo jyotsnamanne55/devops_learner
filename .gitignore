@@ -1,0 +1,7 @@
+*.pem
+*.log
+*.csv
+.env
+.aws/
+report_*.txt
+
